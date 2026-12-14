@@ -1,4 +1,4 @@
-# Customer Purchase Behavior and Segmentation Analysis in Retail
+# Customer Purchase Behavior and Segmentation Analysis in Retail using Python, MYSQL and Power BI
 
 ## 📌 Project Overview
 
